@@ -1,14 +1,18 @@
-# Sitio web · Dr. Mauricio Padilla (Ronda 1)
+# Sitio web · Dr. Mauricio Padilla
 
-Sitio estático del Dr. Mauricio Padilla (Cirujano Plástico Certificado · Polanco, CDMX).
+Sitio estático multipágina del Dr. Mauricio Padilla (cirujano plástico certificado, Polanco, CDMX). Dominio canónico: `https://drmauriciopadilla.com`.
 
 ## Estructura
-- `index.html`: aplicación estática completa (HTML, CSS y JS) con navegación por secciones (`#inicio`, `#procedimientos`, `#inyectables`, `#resultados`, `#doctor`, `#antes-de-operarte`, `#valoracion`, `#blog`).
-- `img/`: retratos del doctor, logotipo y 8 casos clínicos reales de antes y después (`caso01` a `caso08`).
+- Páginas HTML reales por ruta (`index.html`, `procedimientos/index.html`, `blefaroplastia-cdmx/index.html`, `blog/...`).
+- `css/site.css` y `js/site.js`: estilos y comportamiento compartidos.
+- `img/`: retratos, logotipo, casos clínicos y versiones WebP.
 - `fonts/`: tipografías locales (`eina01` y `graphik`).
+- `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `favicon.ico` y `vercel.json`.
 
-## Cambios aplicados (Ronda 1)
-1. **Inicio · Portada**: subtítulo actualizado bajo «Tu cuerpo no es una tendencia.».
-2. **El doctor · Manifiesto**: integración del manifiesto oficial del Brand Book (pág. 5).
-3. **Resultados**: incorporación de 7 nuevos casos reales de antes y después (`caso02`–`caso08`) y selector interactivo en portada.
-4. **Procedimientos**: incorporación de **Inyectables** (toxina botulínica, ácido hialurónico y bioestimuladores en consultorio) manteniendo Blefaroplastia y Cirugía mamaria como cirugías insignia.
+## Contenido médico
+Los placeholders entre corchetes (`[NÚMERO]`, `[Rango orientativo por definir con el doctor]`, `[Tiempos por validar con el doctor]`, `[Días mínimos por validar]`, etc.) se mantienen hasta que el doctor los valide.
+
+## Regenerar páginas
+```bash
+python3 scripts/build_site.py
+```
