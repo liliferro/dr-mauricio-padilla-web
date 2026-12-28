@@ -1,0 +1,46 @@
+# Dr. Mauricio Padilla
+
+> Sitio oficial del Dr. Mauricio Padilla, cirujano plástico certificado con consulta en Lafontaine 73, piso 3, Polanco, Ciudad de México. El sitio explica procedimientos, resultados, credenciales verificables y cómo agendar una valoración. El contenido médico y los textos entre corchetes están pendientes de validación por el doctor.
+
+## Datos clave
+
+- Nombre: Dr. Mauricio Padilla Sierra
+- Especialidad: cirugía plástica
+- Cédula profesional: 9536085
+- Cédula de especialidad: 14533178
+- Certificado CMCPER: 2544
+- Consultorio: Lafontaine 73, piso 3, Polanco, CDMX
+- Teléfono / WhatsApp: +52 55 7422 9095
+- Instagram: https://www.instagram.com/dr.mauriciopadilla/
+- Sitio canónico: https://drmauriciopadilla.com/
+
+## Páginas principales
+
+- [Inicio](https://drmauriciopadilla.com/): Presentación del doctor, cirugías insignia, resultados y preguntas frecuentes.
+- [Procedimientos](https://drmauriciopadilla.com/procedimientos/): Índice de blefaroplastia, cirugía mamaria, lipo 360, abdominoplastia, mommy makeover, revisión e inyectables.
+- [Resultados](https://drmauriciopadilla.com/resultados/): Casos reales de antes y después, con contexto de qué se hizo.
+- [El doctor](https://drmauriciopadilla.com/dr-mauricio-padilla/): Manifiesto, cédulas, formación, certificación y forma de consulta.
+- [Antes de operarte](https://drmauriciopadilla.com/antes-de-operarte/): Contras, recorrido de la valoración a la recuperación y preguntas frecuentes.
+- [Valoración](https://drmauriciopadilla.com/valoracion/): Formulario para agendar valoración presencial en Polanco o por videoconsulta.
+- [Blog](https://drmauriciopadilla.com/blog/): Guías para llegar a la valoración con mejores preguntas.
+
+## Procedimientos
+
+- [Blefaroplastia en CDMX](https://drmauriciopadilla.com/blefaroplastia-cdmx/): Cirugía de párpados superiores e inferiores; para quién sí, contras, riesgos y recuperación.
+- [Cirugía mamaria en CDMX](https://drmauriciopadilla.com/cirugia-mamaria-cdmx/): Aumento, reducción y simetría según proporción.
+- [Lipo 360 y LipoHD en CDMX](https://drmauriciopadilla.com/lipo-360-cdmx/): Contorno del torso por proporción.
+- [Abdominoplastia en CDMX](https://drmauriciopadilla.com/abdominoplastia-cdmx/): Cuando piel y pared abdominal ya no responden.
+- [Mommy makeover en CDMX](https://drmauriciopadilla.com/mommy-makeover-cdmx/): Plan combinado después de la maternidad.
+- [Cirugía de revisión en CDMX](https://drmauriciopadilla.com/cirugia-de-revision-cdmx/): Segunda opinión y corrección.
+- [Inyectables en CDMX](https://drmauriciopadilla.com/inyectables-cdmx/): Toxina botulínica, ácido hialurónico y bioestimuladores en consultorio.
+
+## Blog
+
+- [Recuperación de una blefaroplastia](https://drmauriciopadilla.com/blog/blefaroplastia-recuperacion/): Etapas de recuperación de la cirugía de párpados.
+- [Aumento, reducción o corrección mamaria](https://drmauriciopadilla.com/blog/aumento-reduccion-o-correccion-mamaria/): Diferencias entre las tres cirugías de mama.
+- [Cómo elegir cirujano plástico en CDMX](https://drmauriciopadilla.com/blog/como-elegir-cirujano-plastico/): Seis datos que se pueden verificar.
+
+## Optional
+
+- [Versión extendida para modelos](https://drmauriciopadilla.com/llms-full.txt)
+- [Sitemap](https://drmauriciopadilla.com/sitemap.xml)
