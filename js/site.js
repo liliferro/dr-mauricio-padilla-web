@@ -1,4 +1,39 @@
 (function () {
+  function trackLead(params) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: 'generate_lead' }, params));
+    if (window.gtag) window.gtag('event', 'generate_lead', params);
+  }
+
+  function whatsappLinkUrl(href) {
+    try {
+      const url = new URL(href, location.href);
+      url.searchParams.delete('text');
+      return url.toString();
+    } catch (_) {
+      return href.split('?')[0];
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a');
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    if (href.indexOf('wa.me') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
+      trackLead({ method: 'whatsapp', link_url: whatsappLinkUrl(link.href || href) });
+      return;
+    }
+    if (href.indexOf('tel:') === 0) {
+      trackLead({ method: 'phone' });
+    }
+  });
+
+  document.addEventListener('submit', (e) => {
+    const form = e.target;
+    if (!form || form.tagName !== 'FORM') return;
+    trackLead({ method: 'form', form_id: form.id || '' });
+  });
+
   const menu = document.getElementById('menu');
   let lastBurger = null;
   function setMenu(open) {
